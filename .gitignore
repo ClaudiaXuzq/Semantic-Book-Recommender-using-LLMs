@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# PyCharm
+.idea/
+
+# VS Code (如果你也用)
+.vscode/
+
+# 环境变量文件
+.env
+.env.local
+.env.*.local
+
+# 日志、临时文件
+*.log
+*.tmp
+.DS_Store
+
+# 数据库文件（如 SQLite）
+*.db
